@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Museum Website Concept</title>
+    
+    <link href="https://fonts.googleapis.com/css?family=Inter:400,700&display=swap" rel="stylesheet" />
+    <style>
+      @import url('https://fonts.googleapis.com/css?family=Inter:400,700&display=swap');
+
+      body {
+        font-family: 'Inter', Arial, sans-serif;
+        margin: 0;
+        background: #f8fafc;
+        color: #222;
+      }
+      .navbar {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 1rem 2rem;
+        background: #212e52;
+      }
+      .navbar ul {
+        list-style: none;
+        display: flex;
+        gap: 2rem;
+        margin: 0;
+        padding: 0;
+      }
+      .navbar a {
+        color: #fff;
+        text-decoration: underline;
+        font-size: 1rem;
+        transition: color 0.3s;
+      }
+      .navbar a:hover, .navbar .active {
+        color: #ffd700;
+      }
+      .logo {
+        height: 40px;
+      }
+      .hero {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 2rem;
+        padding: 4rem 2rem;
+        background: #fff;
+      }
+      .hero-img {
+        width: 350px;
+        border-radius: 1rem;
+        box-shadow: 0 4px 16px rgba(33,46,82,0.15);
+      }
+      .hero-text {
+        max-width: 450px;
+      }
+      .hero-text h1 {
+        font-size: 2.5rem;
+        margin-bottom: 1rem;
+      }
+      .hero-text p {
+        font-size: 1.125rem;
+        margin-bottom: 2rem;
+        color: #536991;
+      }
+      .cta-btn {
+        background: #212e52;
+        color: #fff;
+        border: none;
+        border-radius: 0.5rem;
+        padding: 0.75rem 3rem;
+        font-size: 1.125rem;
+        font-weight: 700;
+        cursor: pointer;
+        box-shadow: 0 2px 8px rgba(33,46,82,0.1);
+        transition: background 0.3s, transform 0.3s;
+      }
+      .cta-btn:hover {
+        background: #536991;
+        transform: scale(1.08);
+      }
+      @media (max-width: 1024px) {
+        .hero {
+          flex-direction: column;
+          padding: 2rem 1rem;
+          gap: 1.5rem;
+        }
+        .hero-img { width: 80vw; }
+      }
+      @media (max-width: 768px) {
+        .navbar { flex-direction: column; }
+        .hero-text h1 { font-size: 2rem; }
+        .hero-text p { font-size: 1rem; }
+        .cta-btn { width: 100%; }
+      }
+      @media (max-width: 480px) {
+        .hero { padding: 1rem 0.5rem; }
+        .hero-img { width: 100vw; }
+        .hero-text h1 { font-size: 1.25rem; }
+      }
+      footer {
+        text-align: center;
+        padding: 1rem;
+        background: #212e52;
+        color: #fff;
+        font-size: 0.9rem;
+        margin-top: 2rem;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <nav class="navbar">
+        <img src="images/logo.png" alt="Museum Logo" class="logo" />
+        <ul>
+          <li><a href="#">Explore</a></li>
+          <li><a href="#">Gallery</a></li>
+          <li><a href="#">Events</a></li>
+          <li><a href="#" class="active">Visit</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <section class="hero">
+        <img src="images/hero-image.jpg" alt="Museum Exhibit" class="hero-img" />
+        <div class="hero-text">
+          <h1>Discover History</h1>
+          <p>Experience the wonders of the past at our museum. Step inside and journey through time.</p>
+          <button class="cta-btn">Visit Now</button>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <p>&copy; 2025 Museum. All rights reserved.</p>
+    </footer>
+  </body>
+</html>
